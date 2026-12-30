@@ -1,0 +1,38 @@
+# Personal planner data (never publish)
+planner.db
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+*.sqlite-*
+*.sqlite3-*
+mylife-backup-*.json
+*backup*.json
+backups/
+private/
+personal/
+screenshots-private/
+public/planner-background.webp
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+secrets.json
+config.local.*
+.vscode/
+
+# Python, editor and runtime artifacts
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.coverage
+node_modules/
+.DS_Store
+Thumbs.db
+*.log

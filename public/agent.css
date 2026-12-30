@@ -1,0 +1,43 @@
+/* Original CSS-only workspace background. No private image assets are bundled. */
+.main {
+  background-image: radial-gradient(ellipse at top right, #e9f2e9 0%, transparent 56%), radial-gradient(ellipse at bottom left, #f4e7ef 0%, transparent 55%), linear-gradient(125deg, #f7faf8, #f5f3f8);
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  min-height: 100vh;
+}
+/* Opaque task cards keep text crisp over the workspace background. */
+.main .card { background-color: rgba(255,255,255,.97); }
+.main .card.hero { background-color: #1d4c3d; }
+.main .card.goal-card { background-color: #eff7f2; }
+#planner-agent { font-family: Inter,"Segoe UI",Arial,sans-serif; color:#172521; }
+#planner-agent [hidden] { display:none!important; }
+#pa-toggle { position:fixed;z-index:12;bottom:22px;right:22px;display:flex;gap:9px;align-items:center;
+  background:#164d3d;color:white;border:0;border-radius:999px;box-shadow:0 5px 25px #143d3050;
+  padding:13px 18px;font-size:14px;font-weight:700;cursor:pointer; }
+#pa-toggle span { font-size:21px;line-height:1; }
+#pa-panel { position:fixed;z-index:13;bottom:22px;right:22px;width:min(420px,calc(100vw - 28px));
+  max-height:min(770px,calc(100dvh - 44px));display:flex;flex-direction:column;border:1px solid #dbe5dd;
+  background:#fff;border-radius:17px;box-shadow:0 10px 60px #152d2440;overflow:hidden; }
+.pa-header { display:flex;justify-content:space-between;align-items:center;background:#164d3d;color:white;padding:16px 19px; }
+.pa-header strong { font-size:17px; }.pa-header small { display:block;color:#cadfd3;font-size:11px;margin-top:3px; }
+#pa-close { border:0;background:transparent;color:white;font-size:24px;cursor:pointer;line-height:1; }
+.pa-date { display:flex;align-items:center;justify-content:space-between;gap:8px;padding:11px 15px;border-bottom:1px solid #e3e9e5;font-size:12px;font-weight:650; }
+.pa-date input { padding:7px;border:1px solid #d9e3dc;border-radius:7px;color:#162b22; }
+#pa-messages { overflow-y:auto;padding:15px;flex:1;min-height:100px; }
+.pa-message { margin-bottom:12px;padding:10px 12px;border-radius:12px;background:#f0f4f1;font-size:13px;line-height:1.5;white-space:pre-wrap;overflow-wrap:anywhere; }
+.pa-message.pa-user { background:#dbefe3;margin-left:25px; }
+.pa-speaker { display:block;font-weight:700;font-size:10px;letter-spacing:.4px;color:#416351;margin-bottom:4px; }
+#pa-proposal { flex-shrink:1;overflow:auto;max-height:235px;margin:0 12px 10px;padding:12px;border:1px solid #d6e8da;background:#f1f8f3;border-radius:10px;font-size:12px;line-height:1.45; }
+#pa-proposal ul { padding-left:17px;margin:8px 0; } #pa-proposal li { margin:5px 0;overflow-wrap:anywhere; }
+.pa-warning { border-radius:7px;background:#fff1d9;color:#885e1d;white-space:pre-wrap;padding:8px;margin-bottom:8px;overflow-wrap:anywhere; }
+.pa-buttons { display:flex;justify-content:flex-end;gap:8px; }
+.pa-buttons button,#pa-send { cursor:pointer;padding:8px 12px;border:1px solid #d4e0d7;border-radius:8px;font-weight:700;font-size:12px;background:white;color:#164d3d; }
+.pa-buttons .pa-apply,#pa-send { background:#14634d;color:white;border-color:#14634d; }
+#pa-form { border-top:1px solid #e2e8e4;margin:0;padding:11px 12px 8px;display:flex;gap:7px;align-items:flex-end; }
+#pa-input { flex:1;min-width:0;resize:vertical;max-height:145px;border:1px solid #dbe5df;border-radius:8px;padding:9px;font-size:13px;line-height:1.4; }
+#pa-send { min-width:68px;white-space:nowrap; } .pa-foot { color:#68756e;font-size:10px;padding:0 12px 11px; }
+.pa-sr { position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%); }
+#planner-agent button:focus-visible { outline:3px solid #a1cdb6;outline-offset:2px; }
+@media(max-width:720px){ #pa-panel {right:14px;bottom:14px;max-height:calc(100dvh - 28px);}#pa-toggle{right:14px;bottom:14px;} .main{background-attachment:scroll;} }

@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f8fa">
+  <title>MyLife Planner</title>
+  <link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="/agent.css">
+  <script src="/app.js" defer></script>
+  <script src="/agent.js" defer></script>
+</head>
+<body>
+<div class="shell">
+  <aside class="sidebar">
+    <div class="brand"><span class="brandmark">✳</span><div>MyLife<span class="brand-sub">PLANNER</span></div></div>
+    <nav id="nav" aria-label="Main navigation"></nav>
+    <div class="sidebar-bottom"><div class="local-dot"><i></i> Local & private</div><button class="nav-button" data-view="settings"><span>⚙</span> Settings</button></div>
+  </aside>
+  <main class="main">
+    <header class="topbar"><div><button class="icon-btn mobile-only" id="menuButton" aria-label="Toggle menu">☰</button><span id="breadcrumb">My workspace</span></div><div class="top-actions"><button class="btn ghost" id="notifyButton">♧ Enable reminders</button><button class="avatar" id="profile" title="Settings">P</button></div></header>
+    <div id="app" aria-live="polite"><p>Loading your planner…</p></div>
+  </main>
+</div>
+<dialog id="modal"><form id="modalForm"><div class="modal-head"><h2 id="modalTitle"></h2><button type="button" class="icon-btn" id="closeModal" aria-label="Close">×</button></div><div id="modalBody"></div><div class="modal-actions"><button type="button" class="btn secondary" id="cancelModal">Cancel</button><button type="submit" class="btn primary" id="saveModal">Save</button></div></form></dialog>
+<div id="toasts" class="toasts" role="status" aria-live="polite"></div>
+</body>
+</html>
